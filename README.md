@@ -11,9 +11,9 @@ I'm an AI / Data Engineer in Paris, with two years of experience in data enginee
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Yacine-BJ/PySpark-Analysis-of-Taxi-Trip-Records-Revenue-Trips-and-Operational-Insights"><img src="assets/project-nyc-taxi-analysis.svg" alt="NYC Taxi Analysis" width="100%"></a>
-<p>Finds impossible trips in New York taxi data, filters them out and keeps 3.3 million for analysis.</p>
-<p><sub>PySpark, Jupyter</sub></p>
+<a href="https://github.com/Yacine-BJ/agentic-supply-chain-optimizer"><img src="assets/project-agentic-supply-chain-optimizer.svg" alt="Agentic Supply Chain Optimizer" width="100%"></a>
+<p>Agents forecast demand per store, move stock between stores, then order the rest within budget.</p>
+<p><sub>LightGBM, Polars, Dash</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Yacine-BJ/voiceprint-speaker-verification"><img src="assets/project-voiceprint.svg" alt="Voiceprint" width="100%"></a>
